@@ -1,4 +1,3 @@
-import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -38,10 +37,25 @@ class ResultScreen extends StatelessWidget {
                 // Display the analyzed image
                 ClipRRect(
                   borderRadius: BorderRadius.circular(12.r),
-                  child: Image.file(
-                    File(imagePath),
+                  child: Image.network(
+                    result.annotatedImageUrl!,
                     height: 300.h,
                     fit: BoxFit.cover,
+                    loadingBuilder: (context, child, loadingProgress) {
+                      if (loadingProgress == null) return child;
+                      return SizedBox(
+                        height: 300.h,
+                        child: const Center(child: CircularProgressIndicator()),
+                      );
+                    },
+                    errorBuilder: (context, error, stackTrace) {
+                      return SizedBox(
+                        height: 300.h,
+                        child: const Center(
+                          child: Icon(Icons.broken_image, size: 64),
+                        ),
+                      );
+                    },
                   ),
                 ),
                 Gap(10.h),
