@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "780363244969",
+    "project_id": "mask-detection-c80df",
+    "storage_bucket": "mask-detection-c80df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780363244969:android:11c8f7b10d62f5705690b8",
+        "android_client_info": {
+          "package_name": "com.example.mask_detector"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6hK7_HZoYya5BM3UkZFtg6tK_PLK_r_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
